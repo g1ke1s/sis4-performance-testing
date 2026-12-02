@@ -1,0 +1,4 @@
+E1a_spawn20 users=40 spawn_rate=20 duration=60s listen_overflows_delta=26
+E1b_spawn2 users=40 spawn_rate=2 duration=60s listen_overflows_delta=0
+E3_single_user users=1 spawn_rate=1 duration=60s listen_overflows_delta=0
+E2_workers10 users=160 spawn_rate=20 duration=60s listen_overflows_delta=137
